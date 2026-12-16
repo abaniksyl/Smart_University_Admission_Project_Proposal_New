@@ -1,0 +1,13 @@
+{
+  "name": "smart-university-admission-system",
+  "version": "1.0.0",
+  "description": "Smart University Admission Management System (CSE 224 DBMS Project)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/app.test.js"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
